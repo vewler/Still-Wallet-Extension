@@ -1,8 +1,10 @@
 name: Release
 
+# A new releases/<version>.md (with its zip next to it) becomes a GitHub release.
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+    paths: ['releases/**']
 
 permissions:
   contents: write
@@ -12,9 +14,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Publish the zip and notes for this tag
+      - name: Publish new versions
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          version="${GITHUB_REF_NAME#v}"
-          gh release create "$GITHUB_REF_NAME" "releases/still-wallet-extension-${version}.zip" --title "$version" --notes-file "releases/${version}.md"
+          for notes in releases/*.md; do
+            version="$(basename "$notes" .md)"
+            if gh release view "v$version" > /dev/null 2>&1; then continue; fi
+            gh release create "v$version" "releases/still-wallet-extension-$version.zip" --title "$version" --notes-file "$notes" --target "$GITHUB_SHA"
+          done
