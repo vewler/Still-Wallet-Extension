@@ -6,6 +6,8 @@ Every file of the wallet is inside the extension, so no code gets loaded from a 
 
 Still testing, so don't put a lot of money in yet.
 
+Website: [stillwallet.net](https://stillwallet.net/)
+
 ## Install
 
 1. Download `still-wallet-extension-<version>.zip` from the [latest release](https://github.com/vewler/Still-Wallet-Extension/releases/latest).
