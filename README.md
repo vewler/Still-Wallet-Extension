@@ -21,7 +21,7 @@ Click the icon to open the wallet. The arrows button at the top opens it in a fu
 
 ## Update
 
-Download the new zip, replace the files in your folder with the new ones and press the reload button on Still Wallet in the extensions page. Your wallet stays.
+A new version comes out every time the wallet on stillwallet.net changes, so both stay the same. Download the new zip, replace the files in your folder with the new ones and press the reload button on Still Wallet in the extensions page. Your wallet stays.
 
 ## Good to know
 
