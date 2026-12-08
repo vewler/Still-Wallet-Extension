@@ -29,7 +29,7 @@ Download the new zip, replace the files in your folder with the new ones and pre
 
 ## Check the zip
 
-The zip is built from the [Still Wallet source](https://github.com/vewler/Still-Wallet) with `npm ci` and `npm run build:extension`. The same commit always gives the same zip, so you can build it yourself and compare the SHA-256 with the one listed on the release.
+The zip is built from the [Still Wallet source](https://github.com/vewler/Still-Wallet) with `npm ci` and `npm run build:extension`. Each release lists its `SOURCE_DATE_EPOCH` and SHA-256. Build the same version with that `SOURCE_DATE_EPOCH` set and you get the exact same zip.
 
 ## Contact
 
