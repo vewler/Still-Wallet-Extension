@@ -4,8 +4,6 @@
 
 Every file of the wallet is inside the extension, so no code gets loaded from a website when you open it. Balances, prices and swaps still go through the stillwallet.net server like on the site. No sign up, no tracking.
 
-Still testing, so don't put a lot of money in yet.
-
 Website: [stillwallet.net](https://stillwallet.net/)
 
 ## Install
