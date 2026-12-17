@@ -4,6 +4,8 @@
 
 Every file of the wallet is inside the extension, so no code gets loaded from a website when you open it. Balances, prices and swaps still go through the stillwallet.net server like on the site. No sign up, no tracking.
 
+It is the same wallet as the site, so it comes with Ledger, Trezor and BitBox02 hardware wallets, a test run of each transaction before you sign on Ethereum and other EVM networks, a recovery phrase encrypted with Argon2id and AES-256-GCM, Tor mode, swaps and WalletConnect. Builds are reproducible (see [Check the zip](#check-the-zip)) and the code is open source under MIT.
+
 Website: [stillwallet.net](https://stillwallet.net/)
 
 ## Install
