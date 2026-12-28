@@ -31,7 +31,7 @@ A new version comes out every time the wallet on stillwallet.net changes, so bot
 
 ## Check the zip
 
-The zip is built from the [Still Wallet source](https://github.com/vewler/Still-Wallet) with `npm ci` and `npm run build:extension`. Each release lists its `SOURCE_DATE_EPOCH` and SHA-256. Build the same version with that `SOURCE_DATE_EPOCH` set and you get the exact same zip.
+The zip is built from the [Still Wallet source](https://github.com/vewler/Still-Wallet) with `npm ci` and `npm run build:extension`. Each release lists its `SOURCE_DATE_EPOCH` and SHA-256. The sound files aren't in the public source because their license doesn't allow it, so you only get the exact same zip if you add them in `src/sounds` and build the same version with that `SOURCE_DATE_EPOCH` set.
 
 ## Contact
 
